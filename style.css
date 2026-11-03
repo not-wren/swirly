@@ -1,0 +1,27 @@
+* {
+    color: lightblue;
+    background-color: mediumpurple;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 16px;
+}
+p {
+    font-weight: 400;
+}
+img{
+    width: 150px;
+}
+
+.noto-serif-jp- {
+  font-family: "Noto Serif JP", serif;
+  font-optical-sizing: auto;
+  font-weight: 200px;
+  font-style: normal;
+}
+
