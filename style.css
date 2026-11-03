@@ -1,6 +1,6 @@
 * {
-    color: lightblue;
-    background-color: mediumpurple;
+    color: rgb(135, 83, 57);
+    background-color: rgb(249, 248, 252);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     text-align: center;
 }
@@ -24,4 +24,6 @@ img{
   font-weight: 200px;
   font-style: normal;
 }
-
+footer{
+    
+}
