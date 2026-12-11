@@ -3,9 +3,9 @@
     background-color: rgb(249, 248, 252);
     text-align: center;
   font-family: "Cormorant Garamond", serif;
-  font-optical-sizing: auto;
+  /*font-optical-sizing: auto;
   font-weight: <weight>;
-  font-style: normal;
+  font-style: normal;*/
 }
 
 body{
@@ -17,9 +17,14 @@ body{
     margin: 0;
 }
 
-#hice{
+#sn{
+    width: 295px;
+}
+
+#hice {
     font-size: x-large;
 }
+
 #hbowl{
     font-size: x-large;
 }
